@@ -19,7 +19,7 @@
   },
   "dependencies": {
     "@tailwindcss/postcss": "^4.3.5",
-    "autoprefixer": "^10.6.2",
+    "autoprefixer": "^10.7.0",
     "katex": "^0.19.1",
     "mathjs": "^15.2.0",
     "postcss": "^8.5.32",
